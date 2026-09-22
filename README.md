@@ -2,12 +2,11 @@
 
 **Cybersecurity learner · Python developer · Building through hands-on projects**
 
-<a href="https://github.com/pedrocsec">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pedrocsec&show_icons=true&theme=dark" />
-</a>
-<a href="https://github.com/pedrocsec">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrocsec&layout=compact&theme=dark" />
-</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning-555555?style=for-the-badge)
 
 I'm currently learning **cybersecurity and programming through practical projects**.
 
