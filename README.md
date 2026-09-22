@@ -2,6 +2,13 @@
 
 **Cybersecurity learner · Python developer · Building through hands-on projects**
 
+<a href="https://github.com/pedrocsec">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pedrocsec&show_icons=true&theme=dark" />
+</a>
+<a href="https://github.com/pedrocsec">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrocsec&layout=compact&theme=dark" />
+</a>
+
 I'm currently learning **cybersecurity and programming through practical projects**.
 
 My main interests are **Web/Application Security, Offensive Security, Bug Bounty and Security Automation**. I'm still exploring the field rather than specializing in a single area, so my focus is on building a solid technical foundation and learning by doing.
@@ -10,7 +17,7 @@ My main interests are **Web/Application Security, Offensive Security, Bug Bounty
 
 My current main project is a **Python-based reconnaissance tool** built as a learning project for authorized security testing.
 
-It currently explores areas such as:
+The tool explores areas such as:
 
 - Certificate Transparency and subdomain discovery
 - DNS resolution
@@ -20,31 +27,7 @@ It currently explores areas such as:
 - Structured JSON output
 - Early-stage security information gathering
 
-The project is intentionally being developed incrementally, with each feature serving as an opportunity to understand the underlying concepts rather than simply assembling existing tools.
-
-### Current learning
-
-- Python
-- Networking fundamentals
-- DNS and HTTP
-- Web security fundamentals
-- Reconnaissance and attack-surface mapping
-- Security automation
-- Linux / command-line workflows
-- Git and software development practices
-
-### Projects
-
-**Recon Tool**  
-A Python reconnaissance project focused on automating the early stages of authorized security testing.
-
-> Repository: [coming soon / private while under development]
-
-### Approach
-
-I prefer building small, working systems and understanding why they work before moving to more complex functionality.
-
-This means my projects are also part of my learning process: documenting limitations, investigating failures, testing assumptions, and improving the implementation over time.
+The project is being developed incrementally, with each feature serving as an opportunity to understand the underlying concepts rather than simply assembling existing tools.
 
 ### Tools & Technologies
 
@@ -57,13 +40,23 @@ This means my projects are also part of my learning process: documenting limitat
 - TCP
 - Certificate Transparency
 - Reconnaissance
+- Web security fundamentals
 
 **Development**
 - Git
 - GitHub
 - macOS
 - Terminal / CLI
+- Security automation
+
+### Approach
+
+I prefer building small, working systems and understanding why they work before moving to more complex functionality.
+
+My projects are part of that learning process: documenting limitations, investigating failures, testing assumptions, and improving the implementation over time.
+
+### Contact
+
+**Email:** `eupedrocarm01@gmail.com`
 
 ---
-
-I'm currently building my foundations in cybersecurity and software development, one project at a time.
