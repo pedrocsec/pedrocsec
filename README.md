@@ -17,7 +17,7 @@ My main interests are **Web/Application Security, Offensive Security, Bug Bounty
 
 ### What I'm working on
 
-My current main project is a **Python-based reconnaissance tool** built as a learning project for authorized security testing.
+My current main project is a Python-based reconnaissance tool built as a learning project for authorized security testing.
 
 The tool explores areas such as:
 
