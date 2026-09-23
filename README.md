@@ -2,11 +2,14 @@
 
 **Cybersecurity learner · Python developer · Building through hands-on projects**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Learning-555555?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-24292F?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-24292F?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-24292F?style=for-the-badge&logo=apple&logoColor=white)
+
+**Status:** Learning
+
+<br>
 
 I'm currently learning **cybersecurity and programming through practical projects**.
 
