@@ -10,7 +10,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-I build practical software by learning in public: web tools for local businesses, personal apps, and security projects built through hands-on practice.
+I build practical software by learning in public: web tools for local businesses and security projects built through hands-on practice.
 
 ---
 
@@ -18,14 +18,6 @@ I build practical software by learning in public: web tools for local businesses
 
 ### CRM de Prospecção — free, no signup, no monthly fee
 A complete prospecting CRM in a **single HTML file**: contact queue with sequential flow, personalized WhatsApp messages with `{{empresa}}`, CSV import with duplicate blocking, sales tracking and local storage. No account, no server, no paywall — open it and start prospecting.
-
-### MONEVO — personal finance PWA
-Local-first personal finance app: your data stays on your device, no cloud, no login. Installable in one tap.
-**Live:** https://monevo-app-six.vercel.app
-
-### ATMOS — weather with model consensus
-Weather app that cross-checks **10 forecast models**, discards outliers and learns per-city weights to improve accuracy.
-**Live:** https://atmos-app-kohl.vercel.app
 
 ### Websites for local businesses
 Conversion-focused websites with WhatsApp integration, chatbots and demos personalized per business — built to turn Google searches into conversations.
